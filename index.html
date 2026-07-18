@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kashish Portfolio</title>
+  <style>
+    /* ====== Global Styles ====== */
+    * {
+      font-family: 'Times New Roman', Times, serif;
+    }
+    body {
+      margin: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #2f579c;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    #about p {
+      font-size: 1.2rem;
+    }
+    h1, h2 {
+      margin-bottom: 20px;
+    }
+    .btn {
+      background: #ff9800;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 20px;
+    }
+    /* ====== Skills Grid ====== */
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .skill {
+      background: rgb(68, 112, 223);
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 150px;
+    }
+    /* ====== Projects ====== */
+    .projects {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .project {
+      background: rgb(68, 112, 223);
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 250px;
+    }
+    /* ====== Contact Form ====== */
+    form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    footer {
+      background: #2a5298;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== Header ====== -->
+  <header>
+    <h1>Kashish Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ====== Hero Section ====== -->
+  <section id="hero" style="background: linear-gradient(to right, rgb(68, 112, 223), #2a5298); color:white;">
+    <h2>Hi, I'm Kashish</h2>
+    <p>Data Analyst & Web Developer</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- ====== About Section ====== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I love turning data into insights and building websites. Currently exploring freelancing on Fiverr and publishing my own projects online.</p>
+  </section>
+
+  <!-- ====== Skills Section ====== -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skill">Excel</div>
+      <div class="skill">Google Sheets</div>
+      <div class="skill">Power BI</div>
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+    </div>
+  </section>
+
+  <!-- ====== Projects Section ====== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>
+          <a href="https://kashishexel.github.io/Currency-Converter/" target="_blank">
+            Currency Converter
+          </a>
+        </h3>
+        <p>A simple website to convert currencies.</p>
+      </div>
+      <div class="project">
+        <h3>
+          <a href="https://kashishexel.github.io/Rock-Paper-Scissor/" target="_blank">
+            Rock-Paper-Scissor
+          </a>
+        </h3>
+        <p>A fun Rock Paper Scissors game built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project">
+        <h3>
+          <a href="datadashboard.png" target="_blank">
+            Data Dashboard
+          </a>
+        </h3>
+        <p>This dashboard shows revenue, user demographics, and sales analytics in a modern interface.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Contact Section ====== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p>Connect with me on 
+      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> | 
+      <a href="https://github.com" target="_blank">GitHub</a> | 
+      <a href="https://fiverr.com" target="_blank">Fiverr</a>
+    </p>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer>
+    <p>Email: kumarsarthak44126@gmail.com</p>
+    <p>Contact me: +91 7061564360</p>
+  </footer>
+
+  <!-- ====== JavaScript ====== -->
+  <script>
+    // Simple form submission alert
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      alert("Thank you for reaching out! I'll get back to you soon.");
+    });
+  </script>
+
+</body>
+</html>
